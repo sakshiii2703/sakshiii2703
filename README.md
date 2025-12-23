@@ -1,6 +1,6 @@
  Hi, I'm Sakshi 👋
 
-I'm a BCS student and an entry-level MERN Stack / Frontend Developer.
+I'm a BCS student and an entry-level MERN Stack / Frontend Developer (Fresher). 
 
 Skills:
 - Rect.js, Javascript, HTML, CSS
