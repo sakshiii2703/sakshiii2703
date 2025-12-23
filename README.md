@@ -1,16 +1,19 @@
-## Hi there 👋
+ Hi, I'm Sakshi 👋
 
-<!--
-**sakshiii2703/sakshiii2703** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BCS student and an entry-level MERN Stack / Frontend Developer.
 
-Here are some ideas to get you started:
+Skills:
+- Rect.js, Javascript, HTML, CSS
+- Node.js, Express.js
+- MongoDB
+- Core Java, Mysql
+- Oop Concepts
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Projects:
+- Horror Movies Website (React.js)
+- Online Hotel Room Booking System ( Java, Mysql)
+- Alumni Mnagement System ( Java, Mysql)
+- Cake Shop Designing (Html, css)
+- Spotify Website (Html, css)
+
+
